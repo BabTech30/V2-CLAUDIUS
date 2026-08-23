@@ -7,6 +7,20 @@
     
     <title>Réservation & Commande | Multitech34</title>
     <meta name="description" content="Réservez votre contrat d'entretien ou commandez vos kits DIY professionnels. Paiement sécurisé, livraison 48h ou retrait gratuit à Lattes.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://www.multi-technique-montpellier.fr/reservation.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Multitech34">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Réservation &amp; Commande">
+    <meta property="og:description" content="Réservez votre contrat d&#x27;entretien ou commandez vos kits DIY professionnels. Paiement sécurisé, livraison 48h ou retrait gratuit à Lattes.">
+    <meta property="og:url" content="https://www.multi-technique-montpellier.fr/reservation.html">
+    <meta property="og:image" content="https://www.multi-technique-montpellier.fr/multitech34.jpg">
+    <meta property="og:image:alt" content="Multitech34 - Bastien, artisan plombier chauffagiste à Lattes">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Réservation &amp; Commande">
+    <meta name="twitter:description" content="Réservez votre contrat d&#x27;entretien ou commandez vos kits DIY professionnels. Paiement sécurisé, livraison 48h ou retrait gratuit à Lattes.">
+    <meta name="twitter:image" content="https://www.multi-technique-montpellier.fr/multitech34.jpg">
 
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -30,6 +44,9 @@
             }
         }
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
@@ -110,8 +127,8 @@
                 </div>
                 
                 <div class="lg:hidden flex items-center">
-                    <a href="tel:0649955298" class="mr-4 text-accent font-bold text-lg"><i class="fas fa-phone"></i></a>
-                    <a href="boutique.html" class="text-primary font-bold"><i class="fas fa-arrow-left"></i></a>
+                    <a href="tel:0649955298" aria-label="Appeler Multitech34" class="mr-4 text-accent font-bold text-lg"><i class="fas fa-phone"></i></a>
+                    <a href="boutique.html" aria-label="Retour à la boutique" class="text-primary font-bold"><i class="fas fa-arrow-left"></i></a>
                 </div>
             </div>
         </div>
@@ -142,7 +159,8 @@
                         <input type="hidden" name="_subject" id="emailSubject" value="🛒 Nouvelle commande Multitech34">
                         <input type="hidden" name="_captcha" value="false">
                         <input type="hidden" name="_template" value="table">
-                        <input type="hidden" name="_next" id="redirectUrl" value="https://multi-technique-montpellier.fr/MultitechKimi/confirmation.html">
+                        <input type="hidden" name="_next" id="redirectUrl" value="https://www.multi-technique-montpellier.fr/confirmation.html">
+                        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
                         
                         <!-- Récapitulatif produit (rempli par JS) -->
                         <div id="productSummary" class="bg-primary/5 border border-primary/20 rounded-2xl p-6 mb-8">
@@ -458,9 +476,9 @@
     <!-- Footer simplifié -->
     <footer class="bg-[#0f2f24] text-white py-8">
         <div class="max-w-4xl mx-auto px-4 text-center">
-            <p class="text-sm text-green-200 mb-2">Â© 2025 Multitech34. Tous droits réservés.</p>
+            <p class="text-sm text-green-200 mb-2">© 2025-2026 Multitech34. Tous droits réservés.</p>
             <p class="text-sm font-medium italic text-green-100 opacity-90">
-                "Créé avec IAmour pour <span class="text-red-500">❤️</span> Lucille <span class="text-red-500">❤️</span>"
+                "Créé avec amour pour <span class="text-red-500">❤️</span> Lucille <span class="text-red-500">❤️</span> — Grâce à Dieu, pour sa gloire."
             </p>
         </div>
     </footer>
@@ -544,7 +562,7 @@
                     <div class="text-center py-4">
                         <i class="fas fa-exclamation-circle text-accent text-3xl mb-3"></i>
                         <p class="text-gray-600">Aucun produit sélectionné.</p>
-                        <a href="boutique.html" class="text-primary font-bold hover:underline">ââ€ Â Retour à la boutique</a>
+                        <a href="boutique.html" class="text-primary font-bold hover:underline">← Retour à la boutique</a>
                     </div>
                 `;
             }

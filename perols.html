@@ -9,8 +9,24 @@
     <meta name="keywords" content="plombier pérols, chauffagiste 34470, climatisation pérols, urgence fuite pérols, entretien chaudière pérols">
     
     <link rel="canonical" href="https://www.multi-technique-montpellier.fr/perols.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Multitech34">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Plombier Chauffagiste Pérols (34470)">
+    <meta property="og:description" content="Artisan plombier chauffagiste à Pérols. Intervention rapide fuite, installation climatisation, entretien chaudière. Bastien intervient en 30min. Devis gratuit.">
+    <meta property="og:url" content="https://www.multi-technique-montpellier.fr/perols.html">
+    <meta property="og:image" content="https://www.multi-technique-montpellier.fr/multitech34.jpg">
+    <meta property="og:image:alt" content="Multitech34 - Bastien, artisan plombier chauffagiste à Lattes">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Plombier Chauffagiste Pérols (34470)">
+    <meta name="twitter:description" content="Artisan plombier chauffagiste à Pérols. Intervention rapide fuite, installation climatisation, entretien chaudière. Bastien intervient en 30min. Devis gratuit.">
+    <meta name="twitter:image" content="https://www.multi-technique-montpellier.fr/multitech34.jpg">
+
     
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
@@ -76,8 +92,8 @@
                 </a>
                 
                 <div class="lg:hidden flex items-center gap-4">
-                    <a href="tel:0649955298" class="text-accent"><i class="fas fa-phone text-xl"></i></a>
-                    <button id="mobile-menu-button" class="p-2 border rounded"><i class="fas fa-bars text-xl"></i></button>
+                    <a href="tel:0649955298" aria-label="Appeler Multitech34" class="text-accent"><i class="fas fa-phone text-xl"></i></a>
+                    <button id="mobile-menu-button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="mobile-menu" class="p-2 border rounded"><i class="fas fa-bars text-xl"></i></button>
                 </div>
             </div>
         </div>
@@ -258,7 +274,7 @@
                     L'artisanat avec le cœur. Expertise technique, sincérité humaine et disponibilité.
                 </p>
                 <div class="flex gap-3">
-                    <img src="Logocapeb.jpg" alt="Membre CAPEB" class="h-12 rounded bg-white p-1">
+                    <img src="Logocapeb.jpg" alt="Membre CAPEB - Confédération de l'Artisanat et des Petites Entreprises du Bâtiment" width="112" height="50" loading="lazy" class="h-12 rounded bg-white p-1">
                 </div>
             </div>
             <div>
@@ -298,18 +314,25 @@
             </div>
         </div>
         <div class="border-t border-green-900 pt-8 text-center">
-            <p class="text-sm text-green-200 mb-2">© 2025 Multitech34. Tous droits réservés.</p>
+            <p class="text-sm text-green-200 mb-2">© 2025-2026 Multitech34. Tous droits réservés.</p>
             <p class="text-sm font-medium italic text-green-100 opacity-90">
-                "Créé avec amour pour â¤ï¸ Lucille â¤ï¸ â€” Grâce à Dieu, pour sa gloire."
+                "Créé avec amour pour ❤️ Lucille ❤️ — Grâce à Dieu, pour sa gloire."
             </p>
         </div>
     </footer>
 
     <!-- Madison Widget -->
     <div class="madison-widget">
-        <button onclick="toggleMadison()" class="madison-button"><i class="fas fa-comment-dots"></i></button>
+        <button onclick="toggleMadison()" class="madison-button" aria-label="Ouvrir le chat avec Madison, assistante Multitech34"><i class="fas fa-comment-dots"></i></button>
         <div id="madisonChat" class="madison-chat">
             <div id="madisonMessages" class="flex-1 p-4 overflow-y-auto bg-gray-50"></div>
             <div class="p-4 bg-white border-t flex gap-2">
                 <input type="text" id="madisonInput" placeholder="Vous êtes à Pérols ?" class="flex-1 border rounded-full px-4 py-2 text-sm outline-none focus:border-primary">
-                <button onclick="sendMessage()" class="bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center"><i class="fa
+                <button onclick="sendMessage()" class="bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="multitech34.js"></script>
+</body>
+</html>

@@ -149,6 +149,17 @@ Pour toute question technique :
 
 ## 📝 Changelog
 
+### Version 2.1 (23/08/2026)
+- ✅ Correction définitive de l'encodage (mojibake résiduel sur llms.txt, robots.txt, sitemap.xml, multitech34.js et la dédicace footer de 16 pages — la v2.0 n'avait pas tout corrigé)
+- 🐛 Réparation de 3 pages HTML tronquées en fin de fichier (perols.html, castelnau.html, mauguio.html) qui ne chargeaient jamais multitech34.js (menu mobile et chat Madison inactifs)
+- 🐛 Réparation de boutique.html tronquée (script de gestion des onglets incomplet)
+- 🐛 Correction du lien de redirection cassé après commande (reservation.html pointait vers une URL invalide)
+- 🔍 SEO technique : balises Open Graph / Twitter Card, preconnect, canonical et meta description manquants ajoutés sur les 16 pages ; dates sitemap.xml actualisées
+- 🖼️ Nouvelle section "Nos réalisations" en page d'accueil utilisant enfin les vraies photos de chantier (auparavant présentes dans le dépôt mais jamais affichées sur le site)
+- ♿ Ajout d'attributs aria-label sur les boutons/liens icône seule (menu mobile, appel, chat Madison)
+- 🛡️ Ajout d'un champ anti-spam (honeypot) sur les formulaires de contact et de commande
+- 🖼️ Attributs width/height/loading="lazy" sur les images pour réduire les décalages de mise en page
+
 ### Version 2.0 (29/12/2025)
 - ✅ Correction complète de l'encodage UTF-8
 - ✅ Tous les accents français corrigés

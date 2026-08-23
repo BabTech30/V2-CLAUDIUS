@@ -3,7 +3,7 @@
  * Version: 5.0
  * Auteur: Bastien Ferrer
  * 
- * Code nettoyÃƒÂ© et optimisÃƒÂ© pour la production
+ * Code nettoyé et optimisé pour la production
  */
 
 (function() {
@@ -19,8 +19,8 @@
         company: 'Multitech34',
         owner: 'Bastien',
         headerOffset: 100,
-        madisonDelay: 8000, // DÃƒÂ©lai avant ouverture auto du chat (8s)
-        typingDelay: 1200   // DÃƒÂ©lai de frappe simulÃƒÂ©
+        madisonDelay: 8000, // Délai avant ouverture auto du chat (8s)
+        typingDelay: 1200   // Délai de frappe simulé
     };
 
     // =========================================
@@ -31,7 +31,7 @@
         initSmoothScroll();
         initMadisonAI();
         initLazyLoading();
-        console.log(`Ã¢Å“â€¦ ${CONFIG.company} v5.0 - SystÃƒÂ¨me initialisÃƒÂ©`);
+        console.log(`✅ ${CONFIG.company} v5.0 - Système initialisé`);
     });
 
     // =========================================
@@ -118,113 +118,113 @@
     const KNOWLEDGE_BASE = [
         {
             keywords: ['urgence', 'fuite', 'inondation', 'eau partout', 'catastrophe', 'vite'],
-            response: `Ã°Å¸Å¡Â¨ <strong>Urgence dÃƒÂ©tectÃƒÂ©e !</strong><br>
-                N'attendez pas, appelez immÃƒÂ©diatement ${CONFIG.owner} :<br>
+            response: `🚨 <strong>Urgence détectée !</strong><br>
+                N'attendez pas, appelez immédiatement ${CONFIG.owner} :<br>
                 <a href="${CONFIG.phoneLink}" class="font-bold text-red-600 text-lg">${CONFIG.phone}</a><br>
                 <span class="text-xs text-gray-500">Intervention 24h/24, 7j/7</span>`,
             priority: 10
         },
         {
-            keywords: ['prix', 'tarif', 'combien', 'devis', 'coÃƒÂ»t', 'budget', 'cher'],
-            response: `Ã°Å¸â€™Â° Excellente question ! Voici nos tarifs indicatifs :<br><br>
-                Ã¢â‚¬Â¢ <strong>Diagnostic urgence :</strong> 89Ã¢â€šÂ¬ TTC<br>
-                Ã¢â‚¬Â¢ <strong>Entretien chaudiÃƒÂ¨re :</strong> dÃƒÂ¨s 99Ã¢â€šÂ¬/an<br>
-                Ã¢â‚¬Â¢ <strong>Entretien clim :</strong> dÃƒÂ¨s 89Ã¢â€šÂ¬<br><br>
-                ${CONFIG.owner} prÃƒÂ©fÃƒÂ¨re toujours voir sur place avant de chiffrer prÃƒÂ©cisÃƒÂ©ment. 
+            keywords: ['prix', 'tarif', 'combien', 'devis', 'coût', 'budget', 'cher'],
+            response: `💰 Excellente question ! Voici nos tarifs indicatifs :<br><br>
+                • <strong>Diagnostic urgence :</strong> 89€ TTC<br>
+                • <strong>Entretien chaudière :</strong> dès 99€/an<br>
+                • <strong>Entretien clim :</strong> dès 89€<br><br>
+                ${CONFIG.owner} préfère toujours voir sur place avant de chiffrer précisément. 
                 <a href="contact.html" class="text-primary font-bold">Demandez un devis gratuit</a> !`
         },
         {
             keywords: ['climatisation', 'clim', 'split', 'gainable', 'froid', 'chaud'],
-            response: `Ã¢Ââ€žÃ¯Â¸Â <strong>Climatisation ?</strong> Vous ÃƒÂªtes au bon endroit !<br><br>
+            response: `❄️ <strong>Climatisation ?</strong> Vous êtes au bon endroit !<br><br>
                 ${CONFIG.owner} installe et entretient :<br>
-                Ã¢â‚¬Â¢ Mono-split & Multi-split<br>
-                Ã¢â‚¬Â¢ Gainable (luxe invisible)<br>
-                Ã¢â‚¬Â¢ Clim rÃƒÂ©versible chaud/froid<br><br>
-                <strong>SpÃƒÂ©cialitÃƒÂ© :</strong> Traitement anti-corrosion pour le littoral Ã°Å¸Å’Å <br>
-                <a href="climatisation.html" class="text-primary font-bold">En savoir plus Ã¢â€ â€™</a>`
+                • Mono-split & Multi-split<br>
+                • Gainable (luxe invisible)<br>
+                • Clim réversible chaud/froid<br><br>
+                <strong>Spécialité :</strong> Traitement anti-corrosion pour le littoral 🌊<br>
+                <a href="climatisation.html" class="text-primary font-bold">En savoir plus →</a>`
         },
         {
-            keywords: ['chauffage', 'chaudiÃƒÂ¨re', 'radiateur', 'pac', 'pompe ÃƒÂ  chaleur', 'froid chez moi'],
-            response: `Ã°Å¸â€Â¥ <strong>ProblÃƒÂ¨me de chauffage ?</strong><br><br>
-                ${CONFIG.owner} est certifiÃƒÂ© <strong>RGE QualiPAC</strong>. Il s'occupe de :<br>
-                Ã¢â‚¬Â¢ Entretien chaudiÃƒÂ¨re gaz (obligatoire)<br>
-                Ã¢â‚¬Â¢ Installation pompe ÃƒÂ  chaleur<br>
-                Ã¢â‚¬Â¢ DÃƒÂ©sembouage radiateurs<br><br>
-                <a href="chauffage.html" class="text-primary font-bold">Voir les solutions Ã¢â€ â€™</a>`
+            keywords: ['chauffage', 'chaudière', 'radiateur', 'pac', 'pompe à chaleur', 'froid chez moi'],
+            response: `🔥 <strong>Problème de chauffage ?</strong><br><br>
+                ${CONFIG.owner} est certifié <strong>RGE QualiPAC</strong>. Il s'occupe de :<br>
+                • Entretien chaudière gaz (obligatoire)<br>
+                • Installation pompe à chaleur<br>
+                • Désembouage radiateurs<br><br>
+                <a href="chauffage.html" class="text-primary font-bold">Voir les solutions →</a>`
         },
         {
-            keywords: ['calcaire', 'adoucisseur', 'tartre', 'eau dure', 'blanc', 'entartrÃƒÂ©'],
-            response: `Ã°Å¸Å¡Â° <strong>Le calcaire, ce flÃƒÂ©au !</strong><br><br>
-                Ãƒâ‚¬ Montpellier/Lattes, l'eau est trÃƒÂ¨s dure (TH > 30Ã‚Â°f). RÃƒÂ©sultat :<br>
-                Ã¢â‚¬Â¢ Robinetterie qui blanchit<br>
-                Ã¢â‚¬Â¢ Chauffe-eau qui claque prÃƒÂ©maturÃƒÂ©ment<br>
-                Ã¢â‚¬Â¢ Peau qui tire<br><br>
-                <strong>Solution :</strong> Adoucisseur volumÃƒÂ©trique posÃƒÂ© par ${CONFIG.owner}.<br>
-                <a href="plomberie.html" class="text-primary font-bold">ProtÃƒÂ©gez votre maison Ã¢â€ â€™</a>`
+            keywords: ['calcaire', 'adoucisseur', 'tartre', 'eau dure', 'blanc', 'entartré'],
+            response: `🚰 <strong>Le calcaire, ce fléau !</strong><br><br>
+                À Montpellier/Lattes, l'eau est très dure (TH > 30°f). Résultat :<br>
+                • Robinetterie qui blanchit<br>
+                • Chauffe-eau qui claque prématurément<br>
+                • Peau qui tire<br><br>
+                <strong>Solution :</strong> Adoucisseur volumétrique posé par ${CONFIG.owner}.<br>
+                <a href="plomberie.html" class="text-primary font-bold">Protégez votre maison →</a>`
         },
         {
             keywords: ['sel', 'mer', 'littoral', 'rouille', 'corrosion', 'palavas', 'grande-motte', 'grau'],
-            response: `Ã°Å¸Å’Å  <strong>Vous ÃƒÂªtes en bord de mer ?</strong><br><br>
+            response: `🌊 <strong>Vous êtes en bord de mer ?</strong><br><br>
                 L'air salin attaque les clims standards en 3 ans !<br>
-                ${CONFIG.owner} installe du matÃƒÂ©riel traitÃƒÂ© <strong>"Blue Fin"</strong> anti-corrosion.<br><br>
-                <a href="littoral.html" class="text-primary font-bold">Solutions littoral Ã¢â€ â€™</a>`
+                ${CONFIG.owner} installe du matériel traité <strong>"Blue Fin"</strong> anti-corrosion.<br><br>
+                <a href="littoral.html" class="text-primary font-bold">Solutions littoral →</a>`
         },
         {
-            keywords: ['boue', 'radiateur froid', 'dÃƒÂ©sembouage', 'circuit', 'bas froid'],
-            response: `Ã¢â„¢Â¨Ã¯Â¸Â <strong>Radiateur froid en bas ?</strong><br><br>
-                C'est de la boue (oxydes mÃƒÂ©talliques) qui s'accumule. ConsÃƒÂ©quences :<br>
-                Ã¢â‚¬Â¢ +15% sur la facture<br>
-                Ã¢â‚¬Â¢ Usure prÃƒÂ©maturÃƒÂ©e de la chaudiÃƒÂ¨re<br><br>
-                <strong>Solution :</strong> DÃƒÂ©sembouage hydrodynamique par ${CONFIG.owner}.<br>
-                <a href="chauffage.html" class="text-primary font-bold">En savoir plus Ã¢â€ â€™</a>`
+            keywords: ['boue', 'radiateur froid', 'désembouage', 'circuit', 'bas froid'],
+            response: `🔧 <strong>Radiateur froid en bas ?</strong><br><br>
+                C'est de la boue (oxydes métalliques) qui s'accumule. Conséquences :<br>
+                • +15% sur la facture<br>
+                • Usure prématurée de la chaudière<br><br>
+                <strong>Solution :</strong> Désembouage hydrodynamique par ${CONFIG.owner}.<br>
+                <a href="chauffage.html" class="text-primary font-bold">En savoir plus →</a>`
         },
         {
-            keywords: ['lattes', 'montpellier', 'mauguio', 'pÃƒÂ©rols', 'secteur', 'zone', 'oÃƒÂ¹', 'intervient'],
-            response: `Ã°Å¸â€œÂ <strong>Zone d'intervention :</strong><br><br>
-                Ã¢â‚¬Â¢ <strong>Base :</strong> Lattes (intervention < 30min)<br>
-                Ã¢â‚¬Â¢ Montpellier et mÃƒÂ©tropole<br>
-                Ã¢â‚¬Â¢ Littoral : Palavas Ã¢â€ â€™ Grau-du-Roi<br><br>
-                <a href="lattes.html" class="text-primary font-bold">Voir les zones Ã¢â€ â€™</a>`
+            keywords: ['lattes', 'montpellier', 'mauguio', 'pérols', 'secteur', 'zone', 'où', 'intervient'],
+            response: `📍 <strong>Zone d'intervention :</strong><br><br>
+                • <strong>Base :</strong> Lattes (intervention < 30min)<br>
+                • Montpellier et métropole<br>
+                • Littoral : Palavas → Grau-du-Roi<br><br>
+                <a href="lattes.html" class="text-primary font-bold">Voir les zones →</a>`
         },
         {
-            keywords: ['syndic', 'copropriÃƒÂ©tÃƒÂ©', 'bailleur', 'agence', 'locataire', 'professionnel'],
-            response: `Ã°Å¸ÂÂ¢ <strong>Vous ÃƒÂªtes un professionnel ?</strong><br><br>
+            keywords: ['syndic', 'copropriété', 'bailleur', 'agence', 'locataire', 'professionnel'],
+            response: `🏢 <strong>Vous êtes un professionnel ?</strong><br><br>
                 ${CONFIG.owner} propose des <strong>contrats d'astreinte</strong> pour syndics et bailleurs :<br>
-                Ã¢â‚¬Â¢ Intervention prioritaire 24/7<br>
-                Ã¢â‚¬Â¢ Rapport photo immÃƒÂ©diat<br>
-                Ã¢â‚¬Â¢ Tarifs nÃƒÂ©gociÃƒÂ©s<br><br>
-                <a href="depannage.html" class="text-primary font-bold">Offres pros Ã¢â€ â€™</a>`
+                • Intervention prioritaire 24/7<br>
+                • Rapport photo immédiat<br>
+                • Tarifs négociés<br><br>
+                <a href="depannage.html" class="text-primary font-bold">Offres pros →</a>`
         },
         {
-            keywords: ['kit', 'diy', 'moi-mÃƒÂªme', 'produit', 'acheter', 'boutique'],
-            response: `Ã°Å¸Â§Â° <strong>Envie de le faire vous-mÃƒÂªme ?</strong><br><br>
-                DÃƒÂ©couvrez nos kits DIY professionnels :<br>
-                Ã¢â‚¬Â¢ Kit entretien clim : 39Ã¢â€šÂ¬<br>
-                Ã¢â‚¬Â¢ Kit urgence plomberie : 29Ã¢â€šÂ¬<br>
-                Ã¢â‚¬Â¢ VidÃƒÂ©o tuto incluse !<br><br>
-                <a href="boutique.html" class="text-primary font-bold">Voir la boutique Ã¢â€ â€™</a>`
+            keywords: ['kit', 'diy', 'moi-même', 'produit', 'acheter', 'boutique'],
+            response: `🧰 <strong>Envie de le faire vous-même ?</strong><br><br>
+                Découvrez nos kits DIY professionnels :<br>
+                • Kit entretien clim : 39€<br>
+                • Kit urgence plomberie : 29€<br>
+                • Vidéo tuto incluse !<br><br>
+                <a href="boutique.html" class="text-primary font-bold">Voir la boutique →</a>`
         },
         {
             keywords: ['contrat', 'entretien', 'annuel', 'maintenance', 'abonnement'],
-            response: `Ã°Å¸â€œâ€¹ <strong>Contrats d'entretien annuels :</strong><br><br>
-                Ã¢â‚¬Â¢ ChaudiÃƒÂ¨re gaz : 99Ã¢â€šÂ¬/an<br>
-                Ã¢â‚¬Â¢ Clim rÃƒÂ©versible : 129Ã¢â€šÂ¬/an<br>
-                Ã¢â‚¬Â¢ Pack maison complÃƒÂ¨te : 279Ã¢â€šÂ¬/an<br><br>
-                <strong>Avantage :</strong> -15% sur tous les dÃƒÂ©pannages !<br>
-                <a href="boutique.html#services" class="text-primary font-bold">Souscrire Ã¢â€ â€™</a>`
+            response: `📋 <strong>Contrats d'entretien annuels :</strong><br><br>
+                • Chaudière gaz : 99€/an<br>
+                • Clim réversible : 129€/an<br>
+                • Pack maison complète : 279€/an<br><br>
+                <strong>Avantage :</strong> -15% sur tous les dépannages !<br>
+                <a href="boutique.html#services" class="text-primary font-bold">Souscrire →</a>`
         },
         {
             keywords: ['bonjour', 'salut', 'hello', 'coucou', 'hey', 'bonsoir'],
-            response: `Bonjour ! Ã°Å¸â€˜â€¹<br><br>
+            response: `Bonjour ! 👋<br><br>
                 Je suis Madison, l'assistante virtuelle de ${CONFIG.owner}.<br>
                 Comment puis-je vous aider aujourd'hui ?<br><br>
-                <em class="text-xs text-gray-500">Tapez votre question ou dÃƒÂ©crivez votre problÃƒÂ¨me...</em>`
+                <em class="text-xs text-gray-500">Tapez votre question ou décrivez votre problème...</em>`
         },
         {
-            keywords: ['merci', 'super', 'gÃƒÂ©nial', 'parfait', 'top'],
-            response: `Avec plaisir ! Ã°Å¸ËœÅ <br><br>
-                N'hÃƒÂ©sitez pas si vous avez d'autres questions.<br>
-                Et si vous voulez parler directement ÃƒÂ  ${CONFIG.owner} :<br>
+            keywords: ['merci', 'super', 'génial', 'parfait', 'top'],
+            response: `Avec plaisir ! 😊<br><br>
+                N'hésitez pas si vous avez d'autres questions.<br>
+                Et si vous voulez parler directement à ${CONFIG.owner} :<br>
                 <a href="${CONFIG.phoneLink}" class="font-bold text-primary">${CONFIG.phone}</a>`
         }
     ];
@@ -232,7 +232,7 @@
     let isChatOpen = false;
 
     function initMadisonAI() {
-        // Ouvrir automatiquement aprÃƒÂ¨s un dÃƒÂ©lai (si pas dÃƒÂ©jÃƒÂ  vu)
+        // Ouvrir automatiquement après un délai (si pas déjà vu)
         if (!sessionStorage.getItem('madison_shown')) {
             setTimeout(() => {
                 if (!isChatOpen) {
@@ -242,7 +242,7 @@
             }, CONFIG.madisonDelay);
         }
 
-        // Gestion de la touche EntrÃƒÂ©e
+        // Gestion de la touche Entrée
         document.addEventListener('keypress', (e) => {
             if (e.key === 'Enter' && document.activeElement.id === 'madisonInput') {
                 window.sendMessage();
@@ -264,7 +264,7 @@
         // Message de bienvenue si premier affichage
         if (isChatOpen && messages.children.length === 0) {
             addMessage(
-                `Bonjour ! Ã°Å¸â€˜â€¹ Je suis <strong>Madison</strong>, l'assistante virtuelle de ${CONFIG.owner}.<br><br>
+                `Bonjour ! 👋 Je suis <strong>Madison</strong>, l'assistante virtuelle de ${CONFIG.owner}.<br><br>
                 Une fuite ? Un projet clim ? Dites-moi tout, je vous oriente !`,
                 'madison'
             );
@@ -308,7 +308,7 @@
                     return acc + (lowerText.includes(normalizedKeyword) ? 1 : 0);
                 }, 0);
 
-                // Bonus pour prioritÃƒÂ©
+                // Bonus pour priorité
                 const finalScore = score + (item.priority || 0);
 
                 if (finalScore > bestScore) {
@@ -320,10 +320,10 @@
             if (bestMatch && bestScore > 0) {
                 addMessage(bestMatch.response, 'madison');
             } else {
-                // RÃƒÂ©ponse par dÃƒÂ©faut
+                // Réponse par défaut
                 addMessage(
-                    `Ã°Å¸Â¤â€ Je ne suis pas certaine de bien comprendre...<br><br>
-                    Pour une rÃƒÂ©ponse prÃƒÂ©cise, le mieux est d'appeler ${CONFIG.owner} directement :<br>
+                    `🤔 Je ne suis pas certaine de bien comprendre...<br><br>
+                    Pour une réponse précise, le mieux est d'appeler ${CONFIG.owner} directement :<br>
                     <a href="${CONFIG.phoneLink}" class="font-bold text-primary text-lg">${CONFIG.phone}</a><br><br>
                     <span class="text-xs text-gray-500">Ou essayez de reformuler votre question !</span>`,
                     'madison'
@@ -407,13 +407,13 @@
     }
 
     // =========================================
-    // 5. UTILITAIRES EXPOSÃƒâ€°S
+    // 5. UTILITAIRES EXPOSÉS
     // =========================================
     window.Multitech34 = {
         config: CONFIG,
         version: '5.0',
         
-        // Fonction utilitaire pour tracking (ÃƒÂ  connecter ÃƒÂ  Google Analytics)
+        // Fonction utilitaire pour tracking (à connecter à Google Analytics)
         trackEvent: function(category, action, label) {
             if (typeof gtag === 'function') {
                 gtag('event', action, {
@@ -421,7 +421,7 @@
                     'event_label': label
                 });
             }
-            console.log(`Ã°Å¸â€œÅ  Event: ${category} / ${action} / ${label}`);
+            console.log(`📊 Event: ${category} / ${action} / ${label}`);
         }
     };
 

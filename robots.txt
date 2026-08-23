@@ -7,20 +7,20 @@
 User-agent: *
 Allow: /
 
-# Fichiers Ã  ne pas indexer
+# Fichiers à ne pas indexer
 Disallow: /confirmation.html
 Disallow: /reservation.html
 Disallow: /*.pdf$
 Disallow: /cgi-bin/
 
-# DÃ©lai entre les requÃªtes (politesse)
+# Délai entre les requêtes (politesse)
 Crawl-delay: 1
 
 # Sitemap principal
 Sitemap: https://www.multi-technique-montpellier.fr/sitemap.xml
 
 # =====================================================
-# RÃˆGLES SPÃ‰CIFIQUES PAR BOT
+# RÈGLES SPÉCIFIQUES PAR BOT
 # =====================================================
 
 # Google
@@ -47,7 +47,7 @@ Allow: /
 User-agent: anthropic-ai
 Allow: /
 
-# CCBot (Common Crawl - utilisÃ© par beaucoup d'IA)
+# CCBot (Common Crawl - utilisé par beaucoup d'IA)
 User-agent: CCBot
 Allow: /
 
@@ -56,7 +56,7 @@ User-agent: PerplexityBot
 Allow: /
 
 # =====================================================
-# BOTS Ã€ BLOQUER (Spam, scraping abusif)
+# BOTS À BLOQUER (Spam, scraping abusif)
 # =====================================================
 
 User-agent: AhrefsBot
@@ -73,5 +73,5 @@ Disallow: /
 
 # =====================================================
 # Contact: babferrer@icloud.com
-# DerniÃ¨re mise Ã  jour: 2025-01
+# Dernière mise à jour: 2026-08
 # =====================================================
